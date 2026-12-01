@@ -1,0 +1,24 @@
+[
+  {
+    "fixture": "Repeated lines and one error",
+    "before": {
+      "DeepSeek-V3-0324": 1033,
+      "o200k_base": 1033
+    },
+    "after": {
+      "DeepSeek-V3-0324": 55,
+      "o200k_base": 52
+    }
+  },
+  {
+    "fixture": "All unique",
+    "before": {
+      "DeepSeek-V3-0324": 1155,
+      "o200k_base": 1155
+    },
+    "after": {
+      "DeepSeek-V3-0324": 1155,
+      "o200k_base": 1155
+    }
+  }
+]
